@@ -57,8 +57,8 @@ envelope, Docker-friendly, test-first) carried over.
    - `invalid_tickets.*` for negative tests
    - `malformed.*` for parse-error paths
 
-6. **Wrote 60 pytest tests** across 8 files, hitting the file-count target
-   from the spec:
+6. **Wrote 60 API-level pytest tests** across 8 files, hitting the file-count
+   target from the spec:
    - `test_ticket_api` (11)
    - `test_ticket_model` (9)
    - `test_import_csv` (6) / `test_import_json` (5) / `test_import_xml` (5)
@@ -66,11 +66,25 @@ envelope, Docker-friendly, test-first) carried over.
    - `test_integration` (5)
    - `test_performance` (5)
 
-7. **Measured coverage**: `pytest --cov=src` → **94% overall** (target ≥85%).
-   Per-module: classifier 100%, models 100%, main 97%, routes 96%, storage
-   89%, importers 86%.
+7. **Added 88 focused unit tests** under `tests/unit/` after the user asked
+   for unit coverage on the key components. Tests exercise `classifier`,
+   `importers`, `storage`, and `models` directly without the HTTP layer:
+   - `tests/unit/test_classifier_unit.py` (20) — confidence math, keyword
+     compilation, priority precedence, case insensitivity, empty input
+   - `tests/unit/test_importers_unit.py` (24) — `parse_csv/json/xml`,
+     `_split_tags`, `_row_to_payload`, `detect_format` parameter matrix,
+     malformed inputs
+   - `tests/unit/test_storage_unit.py` (16) — CRUD, filter combinations,
+     reset, return-list isolation, updated_at refresh
+   - `tests/unit/test_models_unit.py` (28) — Pydantic constraints, enum
+     validation, tag normalisation, partial updates, classification
+     confidence bounds
 
-8. **Wrote four documentation files** for four audiences, with **6 Mermaid
+8. **Measured coverage**: `pytest --cov=src` → **98% overall** (target ≥85%).
+   Per-module: classifier 100%, models 100%, storage 100%, main 97%,
+   routes 96%, importers 98%. Total: 148 tests · 7 uncovered lines out of 381.
+
+9. **Wrote four documentation files** for four audiences, with **6 Mermaid
    diagrams across them**:
    - `README.md` — developer landing page (1 diagram: high-level flowchart)
    - `API_REFERENCE.md` — every endpoint, schema, curl example
@@ -81,9 +95,9 @@ envelope, Docker-friendly, test-first) carried over.
    - `HOWTORUN.md` — step-by-step run instructions (carries the same shape
      as HW1's so the course's "HOWTORUN.md" expectation is met)
 
-9. **Verified locally** before reporting done:
-   - `python -m pytest -v` → 60 passed
-   - `python -m pytest --cov=src` → 94%
+10. **Verified locally** before reporting done:
+   - `python -m pytest -v` → 148 passed
+   - `python -m pytest --cov=src` → 98%
    - `python -m uvicorn src.main:app` boots cleanly with 12 routes
 
 ## Notable engineering decisions

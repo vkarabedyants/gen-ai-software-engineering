@@ -7,7 +7,13 @@ this test suite.
 
 ```mermaid
 flowchart TD
-    subgraph U[Unit tests]
+    subgraph PU[Pure unit · 88]
+        PU1[test_classifier_unit · 20]
+        PU2[test_importers_unit · 24]
+        PU3[test_storage_unit · 16]
+        PU4[test_models_unit · 28]
+    end
+    subgraph U[API-driven unit · 39]
         U1[test_ticket_model · 9]
         U2[test_categorization · 14]
         U3[test_import_csv · 6]
@@ -31,12 +37,17 @@ flowchart TD
         P4[classifier]
         P5[bulk import]
     end
+    PU --> U
     U --> A
     A --> I
     I --> P
 ```
 
-Total: **60 tests · 94% line coverage** (`src/` total). Target was ≥85%.
+Total: **148 tests · 98% line coverage** (`src/` total). Target was ≥85%.
+
+- 60 API-level / integration tests (drive the FastAPI app through `TestClient`)
+- 88 focused unit tests under `tests/unit/` exercising `classifier`,
+  `importers`, `storage`, and `models` directly, without the HTTP layer.
 
 ## 2. How to run
 
@@ -93,14 +104,14 @@ Name                     Stmts   Miss  Cover
 --------------------------------------------
 src/__init__.py              0      0   100%
 src/classifier.py           49      0   100%
-src/importers.py            83     12    86%
+src/importers.py            83      2    98%
 src/main.py                 29      1    97%
 src/models.py               77      0   100%
 src/routes/__init__.py       0      0   100%
 src/routes/tickets.py      107      4    96%
-src/storage.py              36      4    89%
+src/storage.py              36      0   100%
 --------------------------------------------
-TOTAL                      381     21    94%
+TOTAL                      381      7    98%
 ```
 
 A screenshot of this output is at
@@ -126,7 +137,7 @@ magnitude under each budget.
 Use this before merging anything that touches `src/routes/tickets.py`,
 `src/importers.py`, or `src/classifier.py`:
 
-- [ ] `python -m pytest -v` — 60 passed
+- [ ] `python -m pytest -v` — 148 passed
 - [ ] `python -m pytest --cov=src` shows TOTAL ≥ 85%
 - [ ] `python -m uvicorn src.main:app --port 8000` boots cleanly
 - [ ] Swagger UI at `/docs` lists 12 routes (health + 8 ticket routes + …)

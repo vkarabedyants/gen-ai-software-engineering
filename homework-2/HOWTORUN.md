@@ -57,8 +57,8 @@ docker run --rm hw2-support-api:local python -m pytest -v
 ## 4. Run the tests
 
 ```bash
-python -m pytest -v                              # expect 60 passed
-python -m pytest --cov=src --cov-report=term     # expect TOTAL ~94%
+python -m pytest -v                              # expect 148 passed
+python -m pytest --cov=src --cov-report=term     # expect TOTAL ~98%
 python -m pytest --cov=src --cov-report=html
 # open htmlcov/index.html
 ```

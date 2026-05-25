@@ -16,7 +16,7 @@ content. All five tasks from the spec are implemented and verified end-to-end.
 |------|--------|-------|
 | 1 — Multi-format import API | ✅ | `src/routes/tickets.py`, `src/importers.py` |
 | 2 — Auto-classification | ✅ | `src/classifier.py`, `POST /tickets/:id/auto-classify`, `?auto_classify=true` flag |
-| 3 — Test suite | ✅ | `tests/` — **60 tests**, **94% coverage** (target >85%) |
+| 3 — Test suite | ✅ | `tests/` — **148 tests** (60 integration + 88 unit), **98% coverage** (target >85%) |
 | 4 — Multi-level docs | ✅ | This file + `API_REFERENCE.md`, `ARCHITECTURE.md`, `TESTING_GUIDE.md` |
 | 5 — Integration + performance | ✅ | `tests/test_integration.py` (5), `tests/test_performance.py` (5) |
 
@@ -77,7 +77,8 @@ homework-2/
 │   ├── classifier.py      # keyword-based auto-classifier
 │   ├── importers.py       # CSV / JSON / XML parsers
 │   └── routes/tickets.py
-├── tests/                 # 60 pytest cases (8 files)
+├── tests/                 # 148 pytest cases (8 API-level + 4 unit-level files)
+│   └── unit/              # focused unit tests per component
 ├── fixtures/              # 50 CSV + 20 JSON + 30 XML + invalid + malformed
 │   └── generate.py        # deterministic regenerator
 └── docs/
@@ -89,8 +90,8 @@ homework-2/
 ## 🧪 Tests and coverage
 
 ```bash
-python -m pytest -v                       # 60 passed
-python -m pytest --cov=src --cov-report=term  # TOTAL 94%
+python -m pytest -v                       # 148 passed
+python -m pytest --cov=src --cov-report=term  # TOTAL 98%
 ```
 
 See [`TESTING_GUIDE.md`](TESTING_GUIDE.md) for the test pyramid, benchmarks,
