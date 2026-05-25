@@ -1,0 +1,402 @@
+[
+  {
+    "customer_id": "cust-1100",
+    "customer_email": "user100@example.com",
+    "customer_name": "User 100",
+    "subject": "How do I get started?",
+    "description": "I just have a quick general question regarding your product roadmap.",
+    "category": "other",
+    "priority": "urgent",
+    "status": "closed",
+    "assigned_to": "agent-2",
+    "tags": [
+      "trial",
+      "paid"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": null,
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "cust-1101",
+    "customer_email": "user101@example.com",
+    "customer_name": "User 101",
+    "subject": "Need help with onboarding",
+    "description": "Looking for tips to onboard a new team of five engineers.",
+    "category": "other",
+    "priority": "high",
+    "status": "new",
+    "assigned_to": "",
+    "tags": [
+      "free",
+      "vip"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Safari 18",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "cust-1102",
+    "customer_email": "user102@example.com",
+    "customer_name": "User 102",
+    "subject": "Bug: duplicate emails on signup",
+    "description": "Bug: when I create a duplicate tag, the API returns 200 instead of 409.",
+    "category": "bug_report",
+    "priority": "medium",
+    "status": "new",
+    "assigned_to": "agent-3",
+    "tags": [
+      "paid",
+      "vip"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Safari 18",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "cust-1103",
+    "customer_email": "user103@example.com",
+    "customer_name": "User 103",
+    "subject": "Locked out after 2FA reset",
+    "description": "I cannot access my account since this morning. Tried password reset twice.",
+    "category": "account_access",
+    "priority": "urgent",
+    "status": "closed",
+    "assigned_to": "agent-3",
+    "tags": [
+      "vip",
+      "paid"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome 142",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "cust-1104",
+    "customer_email": "user104@example.com",
+    "customer_name": "User 104",
+    "subject": "Unexpected charge on invoice",
+    "description": "Could you clarify the difference between the team and business plans?",
+    "category": "billing_question",
+    "priority": "medium",
+    "status": "resolved",
+    "assigned_to": "agent-3",
+    "tags": [
+      "trial",
+      "vip"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Chrome 142",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "cust-1105",
+    "customer_email": "user105@example.com",
+    "customer_name": "User 105",
+    "subject": "Bug report — settings not saved",
+    "description": "Steps to reproduce: open settings, change locale, save — value is not persisted.",
+    "category": "bug_report",
+    "priority": "high",
+    "status": "resolved",
+    "assigned_to": "agent-3",
+    "tags": [
+      "trial",
+      "enterprise"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Chrome 142",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "cust-1106",
+    "customer_email": "user106@example.com",
+    "customer_name": "User 106",
+    "subject": "Timeout while loading reports",
+    "description": "Receiving HTTP 500 when I press save. The error started today.",
+    "category": "technical_issue",
+    "priority": "high",
+    "status": "in_progress",
+    "assigned_to": "agent-3",
+    "tags": [
+      "free",
+      "vip"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Firefox 130",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "cust-1107",
+    "customer_email": "user107@example.com",
+    "customer_name": "User 107",
+    "subject": "Where is my receipt?",
+    "description": "Could you clarify the difference between the team and business plans?",
+    "category": "billing_question",
+    "priority": "low",
+    "status": "in_progress",
+    "assigned_to": "",
+    "tags": [
+      "free",
+      "enterprise"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari 18",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "cust-1108",
+    "customer_email": "user108@example.com",
+    "customer_name": "User 108",
+    "subject": "How do I get started?",
+    "description": "I just have a quick general question regarding your product roadmap.",
+    "category": "other",
+    "priority": "medium",
+    "status": "resolved",
+    "assigned_to": "",
+    "tags": [
+      "trial",
+      "vip"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": null,
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "cust-1109",
+    "customer_email": "user109@example.com",
+    "customer_name": "User 109",
+    "subject": "Slow page load times",
+    "description": "Receiving HTTP 500 when I press save. The error started today.",
+    "category": "technical_issue",
+    "priority": "urgent",
+    "status": "in_progress",
+    "assigned_to": "",
+    "tags": [
+      "paid",
+      "trial"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Chrome 142",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "cust-1110",
+    "customer_email": "user110@example.com",
+    "customer_name": "User 110",
+    "subject": "Timeout while loading reports",
+    "description": "Every time I open the dashboard the app crashes. Critical for production.",
+    "category": "technical_issue",
+    "priority": "low",
+    "status": "new",
+    "assigned_to": "agent-2",
+    "tags": [
+      "free",
+      "vip"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Firefox 130",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "cust-1111",
+    "customer_email": "user111@example.com",
+    "customer_name": "User 111",
+    "subject": "Need help with onboarding",
+    "description": "Looking for tips to onboard a new team of five engineers.",
+    "category": "other",
+    "priority": "medium",
+    "status": "resolved",
+    "assigned_to": "agent-2",
+    "tags": [
+      "vip",
+      "paid"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": null,
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "cust-1112",
+    "customer_email": "user112@example.com",
+    "customer_name": "User 112",
+    "subject": "Locked out after 2FA reset",
+    "description": "The 2FA code never arrives. Please help, this is blocking my work.",
+    "category": "account_access",
+    "priority": "high",
+    "status": "waiting_customer",
+    "assigned_to": "agent-2",
+    "tags": [
+      "vip",
+      "enterprise"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome 142",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "cust-1113",
+    "customer_email": "user113@example.com",
+    "customer_name": "User 113",
+    "subject": "Would like API for bulk delete",
+    "description": "It would be great to have a dark theme, especially for late-night work.",
+    "category": "feature_request",
+    "priority": "high",
+    "status": "in_progress",
+    "assigned_to": "",
+    "tags": [
+      "trial",
+      "paid"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": null,
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "cust-1114",
+    "customer_email": "user114@example.com",
+    "customer_name": "User 114",
+    "subject": "How do I get started?",
+    "description": "Looking for tips to onboard a new team of five engineers.",
+    "category": "other",
+    "priority": "high",
+    "status": "new",
+    "assigned_to": "agent-2",
+    "tags": [
+      "free",
+      "enterprise"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Safari 18",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "cust-1115",
+    "customer_email": "user115@example.com",
+    "customer_name": "User 115",
+    "subject": "Timeout while loading reports",
+    "description": "Receiving HTTP 500 when I press save. The error started today.",
+    "category": "technical_issue",
+    "priority": "medium",
+    "status": "waiting_customer",
+    "assigned_to": "agent-2",
+    "tags": [
+      "trial",
+      "vip"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": null,
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "cust-1116",
+    "customer_email": "user116@example.com",
+    "customer_name": "User 116",
+    "subject": "Forgot password and 2FA",
+    "description": "I cannot access my account since this morning. Tried password reset twice.",
+    "category": "account_access",
+    "priority": "low",
+    "status": "resolved",
+    "assigned_to": "agent-3",
+    "tags": [
+      "enterprise",
+      "paid"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": null,
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "cust-1117",
+    "customer_email": "user117@example.com",
+    "customer_name": "User 117",
+    "subject": "App crashes when opening dashboard",
+    "description": "Receiving HTTP 500 when I press save. The error started today.",
+    "category": "technical_issue",
+    "priority": "low",
+    "status": "waiting_customer",
+    "assigned_to": "agent-3",
+    "tags": [
+      "enterprise",
+      "paid"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": null,
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "cust-1118",
+    "customer_email": "user118@example.com",
+    "customer_name": "User 118",
+    "subject": "Locked out after 2FA reset",
+    "description": "I cannot access my account since this morning. Tried password reset twice.",
+    "category": "account_access",
+    "priority": "medium",
+    "status": "waiting_customer",
+    "assigned_to": "",
+    "tags": [
+      "enterprise",
+      "vip"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Safari 18",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "cust-1119",
+    "customer_email": "user119@example.com",
+    "customer_name": "User 119",
+    "subject": "Would like API for bulk delete",
+    "description": "Please consider adding keyboard shortcuts, suggestion from our team.",
+    "category": "feature_request",
+    "priority": "urgent",
+    "status": "new",
+    "assigned_to": "",
+    "tags": [
+      "paid",
+      "vip"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": null,
+      "device_type": "mobile"
+    }
+  }
+]

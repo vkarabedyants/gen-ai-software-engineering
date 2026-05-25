@@ -1,0 +1,598 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tickets>
+  <ticket>
+    <customer_id>cust-1200</customer_id>
+    <customer_email>user200@example.com</customer_email>
+    <customer_name>User 200</customer_name>
+    <subject>Please add dark mode</subject>
+    <description>Please consider adding keyboard shortcuts, suggestion from our team.</description>
+    <category>feature_request</category>
+    <priority>medium</priority>
+    <status>resolved</status>
+    <assigned_to>agent-2</assigned_to>
+    <tags>
+      <tag>enterprise</tag>
+      <tag>vip</tag>
+    </tags>
+    <metadata>
+      <source>phone</source>
+      <browser>Firefox 130</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1201</customer_id>
+    <customer_email>user201@example.com</customer_email>
+    <customer_name>User 201</customer_name>
+    <subject>Bug report — settings not saved</subject>
+    <description>Bug: when I create a duplicate tag, the API returns 200 instead of 409.</description>
+    <category>bug_report</category>
+    <priority>medium</priority>
+    <status>closed</status>
+    <assigned_to />
+    <tags>
+      <tag>enterprise</tag>
+      <tag>trial</tag>
+    </tags>
+    <metadata>
+      <source>chat</source>
+      <browser>Safari 18</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1202</customer_id>
+    <customer_email>user202@example.com</customer_email>
+    <customer_name>User 202</customer_name>
+    <subject>Where is my receipt?</subject>
+    <description>Could you clarify the difference between the team and business plans?</description>
+    <category>billing_question</category>
+    <priority>urgent</priority>
+    <status>waiting_customer</status>
+    <assigned_to>agent-3</assigned_to>
+    <tags>
+      <tag>enterprise</tag>
+      <tag>trial</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <browser>Chrome 142</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1203</customer_id>
+    <customer_email>user203@example.com</customer_email>
+    <customer_name>User 203</customer_name>
+    <subject>Need help with onboarding</subject>
+    <description>Looking for tips to onboard a new team of five engineers.</description>
+    <category>other</category>
+    <priority>low</priority>
+    <status>new</status>
+    <assigned_to />
+    <tags>
+      <tag>paid</tag>
+      <tag>trial</tag>
+    </tags>
+    <metadata>
+      <source>phone</source>
+      <browser>Safari 18</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1204</customer_id>
+    <customer_email>user204@example.com</customer_email>
+    <customer_name>User 204</customer_name>
+    <subject>Unexpected charge on invoice</subject>
+    <description>Could you clarify the difference between the team and business plans?</description>
+    <category>billing_question</category>
+    <priority>low</priority>
+    <status>resolved</status>
+    <assigned_to>agent-2</assigned_to>
+    <tags>
+      <tag>enterprise</tag>
+      <tag>paid</tag>
+    </tags>
+    <metadata>
+      <source>api</source>
+      <browser>Chrome 142</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1205</customer_id>
+    <customer_email>user205@example.com</customer_email>
+    <customer_name>User 205</customer_name>
+    <subject>Locked out after 2FA reset</subject>
+    <description>I cannot access my account since this morning. Tried password reset twice.</description>
+    <category>account_access</category>
+    <priority>urgent</priority>
+    <status>waiting_customer</status>
+    <assigned_to>agent-3</assigned_to>
+    <tags>
+      <tag>trial</tag>
+      <tag>enterprise</tag>
+    </tags>
+    <metadata>
+      <source>api</source>
+      <browser>Chrome 142</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1206</customer_id>
+    <customer_email>user206@example.com</customer_email>
+    <customer_name>User 206</customer_name>
+    <subject>Question about subscription pricing</subject>
+    <description>I see a duplicate charge on my latest invoice. Could you please refund?</description>
+    <category>billing_question</category>
+    <priority>low</priority>
+    <status>resolved</status>
+    <assigned_to>agent-1</assigned_to>
+    <tags>
+      <tag>enterprise</tag>
+      <tag>free</tag>
+    </tags>
+    <metadata>
+      <source>web_form</source>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1207</customer_id>
+    <customer_email>user207@example.com</customer_email>
+    <customer_name>User 207</customer_name>
+    <subject>Bug report — settings not saved</subject>
+    <description>Steps to reproduce: open settings, change locale, save — value is not persisted.</description>
+    <category>bug_report</category>
+    <priority>high</priority>
+    <status>waiting_customer</status>
+    <assigned_to>agent-3</assigned_to>
+    <tags>
+      <tag>free</tag>
+      <tag>paid</tag>
+    </tags>
+    <metadata>
+      <source>api</source>
+      <browser>Firefox 130</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1208</customer_id>
+    <customer_email>user208@example.com</customer_email>
+    <customer_name>User 208</customer_name>
+    <subject>Where is my receipt?</subject>
+    <description>Could you clarify the difference between the team and business plans?</description>
+    <category>billing_question</category>
+    <priority>high</priority>
+    <status>resolved</status>
+    <assigned_to>agent-2</assigned_to>
+    <tags>
+      <tag>enterprise</tag>
+      <tag>trial</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <browser>Safari 18</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1209</customer_id>
+    <customer_email>user209@example.com</customer_email>
+    <customer_name>User 209</customer_name>
+    <subject>Need a refund for last month</subject>
+    <description>I see a duplicate charge on my latest invoice. Could you please refund?</description>
+    <category>billing_question</category>
+    <priority>low</priority>
+    <status>waiting_customer</status>
+    <assigned_to>agent-2</assigned_to>
+    <tags>
+      <tag>paid</tag>
+      <tag>vip</tag>
+    </tags>
+    <metadata>
+      <source>api</source>
+      <browser>Safari 18</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1210</customer_id>
+    <customer_email>user210@example.com</customer_email>
+    <customer_name>User 210</customer_name>
+    <subject>Login not working with SSO</subject>
+    <description>The 2FA code never arrives. Please help, this is blocking my work.</description>
+    <category>account_access</category>
+    <priority>urgent</priority>
+    <status>in_progress</status>
+    <assigned_to>agent-3</assigned_to>
+    <tags>
+      <tag>paid</tag>
+      <tag>free</tag>
+    </tags>
+    <metadata>
+      <source>chat</source>
+      <browser>Safari 18</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1211</customer_id>
+    <customer_email>user211@example.com</customer_email>
+    <customer_name>User 211</customer_name>
+    <subject>Question about subscription pricing</subject>
+    <description>I see a duplicate charge on my latest invoice. Could you please refund?</description>
+    <category>billing_question</category>
+    <priority>high</priority>
+    <status>new</status>
+    <assigned_to>agent-1</assigned_to>
+    <tags>
+      <tag>paid</tag>
+      <tag>enterprise</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <browser>Safari 18</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1212</customer_id>
+    <customer_email>user212@example.com</customer_email>
+    <customer_name>User 212</customer_name>
+    <subject>Login not working with SSO</subject>
+    <description>The 2FA code never arrives. Please help, this is blocking my work.</description>
+    <category>account_access</category>
+    <priority>low</priority>
+    <status>waiting_customer</status>
+    <assigned_to>agent-3</assigned_to>
+    <tags>
+      <tag>vip</tag>
+      <tag>paid</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <browser>Safari 18</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1213</customer_id>
+    <customer_email>user213@example.com</customer_email>
+    <customer_name>User 213</customer_name>
+    <subject>Timeout while loading reports</subject>
+    <description>Receiving HTTP 500 when I press save. The error started today.</description>
+    <category>technical_issue</category>
+    <priority>urgent</priority>
+    <status>closed</status>
+    <assigned_to>agent-1</assigned_to>
+    <tags>
+      <tag>trial</tag>
+      <tag>paid</tag>
+    </tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Firefox 130</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1214</customer_id>
+    <customer_email>user214@example.com</customer_email>
+    <customer_name>User 214</customer_name>
+    <subject>Timeout while loading reports</subject>
+    <description>Receiving HTTP 500 when I press save. The error started today.</description>
+    <category>technical_issue</category>
+    <priority>high</priority>
+    <status>new</status>
+    <assigned_to>agent-1</assigned_to>
+    <tags>
+      <tag>paid</tag>
+      <tag>free</tag>
+    </tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Firefox 130</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1215</customer_id>
+    <customer_email>user215@example.com</customer_email>
+    <customer_name>User 215</customer_name>
+    <subject>Timeout while loading reports</subject>
+    <description>Every time I open the dashboard the app crashes. Critical for production.</description>
+    <category>technical_issue</category>
+    <priority>medium</priority>
+    <status>new</status>
+    <assigned_to />
+    <tags>
+      <tag>paid</tag>
+      <tag>vip</tag>
+    </tags>
+    <metadata>
+      <source>chat</source>
+      <browser>Chrome 142</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1216</customer_id>
+    <customer_email>user216@example.com</customer_email>
+    <customer_name>User 216</customer_name>
+    <subject>Getting 500 error on save</subject>
+    <description>Receiving HTTP 500 when I press save. The error started today.</description>
+    <category>technical_issue</category>
+    <priority>medium</priority>
+    <status>new</status>
+    <assigned_to>agent-2</assigned_to>
+    <tags>
+      <tag>vip</tag>
+      <tag>trial</tag>
+    </tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Safari 18</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1217</customer_id>
+    <customer_email>user217@example.com</customer_email>
+    <customer_name>User 217</customer_name>
+    <subject>Forgot password and 2FA</subject>
+    <description>The 2FA code never arrives. Please help, this is blocking my work.</description>
+    <category>account_access</category>
+    <priority>urgent</priority>
+    <status>new</status>
+    <assigned_to>agent-1</assigned_to>
+    <tags>
+      <tag>vip</tag>
+      <tag>enterprise</tag>
+    </tags>
+    <metadata>
+      <source>api</source>
+      <browser>Chrome 142</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1218</customer_id>
+    <customer_email>user218@example.com</customer_email>
+    <customer_name>User 218</customer_name>
+    <subject>Unexpected charge on invoice</subject>
+    <description>I see a duplicate charge on my latest invoice. Could you please refund?</description>
+    <category>billing_question</category>
+    <priority>urgent</priority>
+    <status>new</status>
+    <assigned_to>agent-3</assigned_to>
+    <tags>
+      <tag>trial</tag>
+      <tag>vip</tag>
+    </tags>
+    <metadata>
+      <source>chat</source>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1219</customer_id>
+    <customer_email>user219@example.com</customer_email>
+    <customer_name>User 219</customer_name>
+    <subject>Can't access my account</subject>
+    <description>The 2FA code never arrives. Please help, this is blocking my work.</description>
+    <category>account_access</category>
+    <priority>urgent</priority>
+    <status>new</status>
+    <assigned_to />
+    <tags>
+      <tag>free</tag>
+      <tag>vip</tag>
+    </tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Firefox 130</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1220</customer_id>
+    <customer_email>user220@example.com</customer_email>
+    <customer_name>User 220</customer_name>
+    <subject>Can't access my account</subject>
+    <description>I cannot access my account since this morning. Tried password reset twice.</description>
+    <category>account_access</category>
+    <priority>low</priority>
+    <status>resolved</status>
+    <assigned_to />
+    <tags>
+      <tag>paid</tag>
+      <tag>free</tag>
+    </tags>
+    <metadata>
+      <source>api</source>
+      <browser>Firefox 130</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1221</customer_id>
+    <customer_email>user221@example.com</customer_email>
+    <customer_name>User 221</customer_name>
+    <subject>Slow page load times</subject>
+    <description>Receiving HTTP 500 when I press save. The error started today.</description>
+    <category>technical_issue</category>
+    <priority>medium</priority>
+    <status>waiting_customer</status>
+    <assigned_to>agent-2</assigned_to>
+    <tags>
+      <tag>free</tag>
+      <tag>enterprise</tag>
+    </tags>
+    <metadata>
+      <source>phone</source>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1222</customer_id>
+    <customer_email>user222@example.com</customer_email>
+    <customer_name>User 222</customer_name>
+    <subject>Forgot password and 2FA</subject>
+    <description>I cannot access my account since this morning. Tried password reset twice.</description>
+    <category>account_access</category>
+    <priority>urgent</priority>
+    <status>new</status>
+    <assigned_to />
+    <tags>
+      <tag>trial</tag>
+      <tag>enterprise</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1223</customer_id>
+    <customer_email>user223@example.com</customer_email>
+    <customer_name>User 223</customer_name>
+    <subject>Question about subscription pricing</subject>
+    <description>I see a duplicate charge on my latest invoice. Could you please refund?</description>
+    <category>billing_question</category>
+    <priority>low</priority>
+    <status>resolved</status>
+    <assigned_to>agent-3</assigned_to>
+    <tags>
+      <tag>paid</tag>
+      <tag>free</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <browser>Chrome 142</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1224</customer_id>
+    <customer_email>user224@example.com</customer_email>
+    <customer_name>User 224</customer_name>
+    <subject>Need help with onboarding</subject>
+    <description>Looking for tips to onboard a new team of five engineers.</description>
+    <category>other</category>
+    <priority>urgent</priority>
+    <status>closed</status>
+    <assigned_to />
+    <tags>
+      <tag>free</tag>
+      <tag>enterprise</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <browser>Chrome 142</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1225</customer_id>
+    <customer_email>user225@example.com</customer_email>
+    <customer_name>User 225</customer_name>
+    <subject>Would like API for bulk delete</subject>
+    <description>Please consider adding keyboard shortcuts, suggestion from our team.</description>
+    <category>feature_request</category>
+    <priority>medium</priority>
+    <status>closed</status>
+    <assigned_to>agent-2</assigned_to>
+    <tags>
+      <tag>enterprise</tag>
+      <tag>free</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <browser>Firefox 130</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1226</customer_id>
+    <customer_email>user226@example.com</customer_email>
+    <customer_name>User 226</customer_name>
+    <subject>Unexpected charge on invoice</subject>
+    <description>Could you clarify the difference between the team and business plans?</description>
+    <category>billing_question</category>
+    <priority>urgent</priority>
+    <status>in_progress</status>
+    <assigned_to>agent-2</assigned_to>
+    <tags>
+      <tag>enterprise</tag>
+      <tag>trial</tag>
+    </tags>
+    <metadata>
+      <source>phone</source>
+      <browser>Chrome 142</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1227</customer_id>
+    <customer_email>user227@example.com</customer_email>
+    <customer_name>User 227</customer_name>
+    <subject>Steps to reproduce: search returns empty</subject>
+    <description>Bug: when I create a duplicate tag, the API returns 200 instead of 409.</description>
+    <category>bug_report</category>
+    <priority>low</priority>
+    <status>new</status>
+    <assigned_to>agent-1</assigned_to>
+    <tags>
+      <tag>vip</tag>
+      <tag>paid</tag>
+    </tags>
+    <metadata>
+      <source>api</source>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1228</customer_id>
+    <customer_email>user228@example.com</customer_email>
+    <customer_name>User 228</customer_name>
+    <subject>Can't access my account</subject>
+    <description>I cannot access my account since this morning. Tried password reset twice.</description>
+    <category>account_access</category>
+    <priority>urgent</priority>
+    <status>new</status>
+    <assigned_to>agent-3</assigned_to>
+    <tags>
+      <tag>vip</tag>
+      <tag>paid</tag>
+    </tags>
+    <metadata>
+      <source>chat</source>
+      <browser>Safari 18</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>cust-1229</customer_id>
+    <customer_email>user229@example.com</customer_email>
+    <customer_name>User 229</customer_name>
+    <subject>Defect in date picker</subject>
+    <description>Bug: when I create a duplicate tag, the API returns 200 instead of 409.</description>
+    <category>bug_report</category>
+    <priority>high</priority>
+    <status>waiting_customer</status>
+    <assigned_to>agent-3</assigned_to>
+    <tags>
+      <tag>paid</tag>
+      <tag>vip</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <browser>Safari 18</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+</tickets>
