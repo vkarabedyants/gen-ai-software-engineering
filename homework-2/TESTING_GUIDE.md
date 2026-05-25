@@ -7,11 +7,17 @@ this test suite.
 
 ```mermaid
 flowchart TD
-    subgraph PU[Pure unit · 88]
-        PU1[test_classifier_unit · 20]
-        PU2[test_importers_unit · 24]
-        PU3[test_storage_unit · 16]
-        PU4[test_models_unit · 28]
+    subgraph PU[Pure unit · 152]
+        PU1[classifier_unit · 19]
+        PU2[classifier_math + logging · 11]
+        PU3[importers_unit · 31]
+        PU4[importers_edge · 14]
+        PU5[storage_unit · 16]
+        PU6[models_unit · 22]
+        PU7[boundaries_unit · 14]
+        PU8[temporal_unit · 6]
+        PU9[error_contract_unit · 10]
+        PU10[property + Hypothesis · 8]
     end
     subgraph U[API-driven unit · 39]
         U1[test_ticket_model · 9]
@@ -20,15 +26,15 @@ flowchart TD
         U4[test_import_json · 5]
         U5[test_import_xml · 5]
     end
+    subgraph A[API surface · 11]
+        A1[test_ticket_api]
+    end
     subgraph I[Integration · 5]
         I1[full lifecycle]
         I2[bulk import + auto-classify]
         I3[concurrent creates]
         I4[combined filter]
         I5[import → classify → filter]
-    end
-    subgraph A[API surface · 11]
-        A1[test_ticket_api]
     end
     subgraph P[Performance · 5]
         P1[throughput]
@@ -37,17 +43,26 @@ flowchart TD
         P4[classifier]
         P5[bulk import]
     end
-    PU --> U
-    U --> A
-    A --> I
-    I --> P
+    PU --> U --> A --> I --> P
 ```
 
-Total: **148 tests · 98% line coverage** (`src/` total). Target was ≥85%.
+Total: **212 tests · 99% line coverage** (`src/` total). Target was ≥85%.
 
-- 60 API-level / integration tests (drive the FastAPI app through `TestClient`)
-- 88 focused unit tests under `tests/unit/` exercising `classifier`,
-  `importers`, `storage`, and `models` directly, without the HTTP layer.
+- 60 API-level tests (drive the FastAPI app through `TestClient`)
+- 152 unit tests under `tests/unit/` covering:
+  - direct component exercises (classifier, importers, storage, models)
+  - exact boundary-value tests (1/200 chars subject, 10/2000 description, 64 customer_id)
+  - **Hypothesis property-based** tests for classifier robustness, parser
+    invariants, and `_split_tags` idempotency
+  - exact confidence-math assertions (0.5/0.65/0.80/0.95) + `caplog`-asserted
+    classifier logging
+  - encoding edges: UTF-8 BOM in CSV, unicode/emoji across all three formats,
+    CRLF + mixed line endings, header-only CSV, empty JSON list, empty XML root
+  - mixed valid+invalid in one batch, empty upload, unknown extension
+  - temporal invariants (`created_at ≤ updated_at`, `resolved_at` only on
+    `status=resolved`, `resolved_at` not overwritten by unrelated PUTs)
+  - error envelope contract verifier — every 4xx response and every
+    per-row import failure has the documented `{error, details[]}` shape.
 
 ## 2. How to run
 
@@ -108,10 +123,10 @@ src/importers.py            83      2    98%
 src/main.py                 29      1    97%
 src/models.py               77      0   100%
 src/routes/__init__.py       0      0   100%
-src/routes/tickets.py      107      4    96%
+src/routes/tickets.py      107      1    99%
 src/storage.py              36      0   100%
 --------------------------------------------
-TOTAL                      381      7    98%
+TOTAL                      381      4    99%
 ```
 
 A screenshot of this output is at
@@ -137,7 +152,7 @@ magnitude under each budget.
 Use this before merging anything that touches `src/routes/tickets.py`,
 `src/importers.py`, or `src/classifier.py`:
 
-- [ ] `python -m pytest -v` — 148 passed
+- [ ] `python -m pytest -v` — 212 passed
 - [ ] `python -m pytest --cov=src` shows TOTAL ≥ 85%
 - [ ] `python -m uvicorn src.main:app --port 8000` boots cleanly
 - [ ] Swagger UI at `/docs` lists 12 routes (health + 8 ticket routes + …)

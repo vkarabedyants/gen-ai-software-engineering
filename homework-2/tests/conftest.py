@@ -32,13 +32,9 @@ def fixtures_dir() -> Path:
     return FIXTURES
 
 
+from .factories import ticket_payload as _ticket_payload  # noqa: E402
+
+
 def make_ticket_payload(**overrides):
-    payload = {
-        "customer_id": "cust-001",
-        "customer_email": "alice@example.com",
-        "customer_name": "Alice",
-        "subject": "Login broken after password reset",
-        "description": "I cannot access my account since this morning, please help asap.",
-    }
-    payload.update(overrides)
-    return payload
+    """Back-compat shim; new tests should import from tests.factories."""
+    return _ticket_payload(**overrides)
