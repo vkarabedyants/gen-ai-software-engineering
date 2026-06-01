@@ -1,0 +1,4 @@
+# The app itself is dependency-free (standard library only).
+# These are dev/test dependencies used by the Unit Test Generator agent.
+pytest>=8.0
+pytest-cov>=5.0
