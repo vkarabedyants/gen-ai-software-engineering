@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node (only package.json is used; no install needed)
+node_modules/
+
+# Env / IDE / OS
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local screenshot render scaffolding
+docs/screenshots/_terminals/

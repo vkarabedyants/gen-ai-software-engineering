@@ -1,0 +1,12 @@
+{
+  "name": "homework-4-agent-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "description": "4-agent bug-fixing pipeline (Research Verifier, Bug Fixer, Security Verifier, Unit Test Generator) operating on a sample bill-splitter app.",
+  "scripts": {
+    "pipeline": "python run_pipeline.py --check",
+    "pipeline:live": "python run_pipeline.py --live",
+    "test": "python -m pytest -q"
+  },
+  "license": "MIT"
+}
