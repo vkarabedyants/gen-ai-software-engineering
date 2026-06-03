@@ -1,0 +1,5 @@
+customer_id,customer_email,customer_name,subject,description,category,priority,status,assigned_to,tags,source,browser,device_type
+cust-1900,not-an-email,User 900,How do I get started?,Looking for tips to onboard a new team of five engineers.,other,low,in_progress,,"vip,enterprise",chat,Chrome 142,desktop
+cust-1901,user901@example.com,User 901,,I just have a quick general question regarding your product roadmap.,other,medium,waiting_customer,agent-3,"trial,enterprise",chat,Firefox 130,desktop
+cust-1902,user902@example.com,User 902,Need help with onboarding,short,other,high,new,agent-3,"enterprise,vip",email,Firefox 130,desktop
+cust-1903,user903@example.com,User 903,How do I get started?,I just have a quick general question regarding your product roadmap.,made_up_category,high,closed,agent-3,"vip,paid",phone,,desktop

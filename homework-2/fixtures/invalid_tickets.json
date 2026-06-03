@@ -1,0 +1,42 @@
+[
+  {
+    "customer_id": "cust-1000",
+    "customer_email": "bad",
+    "customer_name": "User 0",
+    "subject": "Can't access my account",
+    "description": "The 2FA code never arrives. Please help, this is blocking my work.",
+    "category": "account_access",
+    "priority": "urgent",
+    "status": "new",
+    "assigned_to": "",
+    "tags": [
+      "paid",
+      "free"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Firefox 130",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "cust-1001",
+    "customer_email": "user1@example.com",
+    "customer_name": "User 1",
+    "subject": "",
+    "description": "Could you clarify the difference between the team and business plans?",
+    "category": "billing_question",
+    "priority": "high",
+    "status": "new",
+    "assigned_to": "agent-3",
+    "tags": [
+      "vip",
+      "enterprise"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Safari 18",
+      "device_type": "desktop"
+    }
+  }
+]

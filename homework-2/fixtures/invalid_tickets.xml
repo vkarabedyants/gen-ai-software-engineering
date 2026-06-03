@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tickets>
+  <ticket>
+    <customer_id>cust-1000</customer_id>
+    <customer_email>still-bad</customer_email>
+    <customer_name>User 0</customer_name>
+    <subject>Can't access my account</subject>
+    <description>The 2FA code never arrives. Please help, this is blocking my work.</description>
+    <category>account_access</category>
+    <priority>urgent</priority>
+    <status>new</status>
+    <assigned_to />
+    <tags>
+      <tag>paid</tag>
+      <tag>free</tag>
+    </tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Firefox 130</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+</tickets>

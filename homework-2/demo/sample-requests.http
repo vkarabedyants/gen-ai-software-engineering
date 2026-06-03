@@ -1,0 +1,60 @@
+### Intelligent Customer Support System — sample requests
+
+@baseUrl = http://localhost:8000
+
+### Health
+GET {{baseUrl}}/health
+
+### Create a single ticket
+POST {{baseUrl}}/tickets
+Content-Type: application/json
+
+{
+  "customer_id": "cust-001",
+  "customer_email": "alice@example.com",
+  "customer_name": "Alice",
+  "subject": "Production down — critical",
+  "description": "Production is down, this is a critical security issue blocking everyone."
+}
+
+### Create with auto-classification
+POST {{baseUrl}}/tickets?auto_classify=true
+Content-Type: application/json
+
+{
+  "customer_id": "cust-002",
+  "customer_email": "bob@example.com",
+  "customer_name": "Bob",
+  "subject": "Login broken",
+  "description": "I cant access my account since this morning, this is blocking my work."
+}
+
+### List all
+GET {{baseUrl}}/tickets
+
+### Filter combined
+GET {{baseUrl}}/tickets?category=billing_question&priority=urgent
+
+### Update (replace <id>)
+PUT {{baseUrl}}/tickets/REPLACE_WITH_REAL_ID
+Content-Type: application/json
+
+{"status": "resolved", "assigned_to": "agent-42"}
+
+### Run auto-classify on existing ticket
+POST {{baseUrl}}/tickets/REPLACE_WITH_REAL_ID/auto-classify?override=true
+
+### Bulk import CSV (requires VS Code REST Client multipart support; use curl otherwise)
+# curl -F "file=@fixtures/sample_tickets.csv" "http://localhost:8000/tickets/import?auto_classify=true"
+
+### Validation error — too short description
+POST {{baseUrl}}/tickets
+Content-Type: application/json
+
+{
+  "customer_id": "cust-003",
+  "customer_email": "carol@example.com",
+  "customer_name": "Carol",
+  "subject": "Hi",
+  "description": "short"
+}
