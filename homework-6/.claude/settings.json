@@ -1,0 +1,16 @@
+{
+  "$comment": "Homework 6 — Claude Code project settings. The PreToolUse hook gates `git push` on test coverage: it runs the suite and blocks the push when total coverage is below 80% (see .claude/hooks/coverage_gate.py). The matcher fires on every Bash call; the script no-ops unless the command is a git push.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/coverage_gate.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

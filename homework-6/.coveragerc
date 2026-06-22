@@ -1,0 +1,18 @@
+# Coverage config for the banking pipeline. `--cov=.` + this file measures the
+# whole project (common/, agents/, integrator.py, mcp/server.py) while excluding
+# tests and any installed packages. The coverage-gate hook (.claude/hooks)
+# parses the TOTAL line produced under this config.
+[run]
+source = .
+omit =
+    tests/*
+    */site-packages/*
+    */.claude/*
+    setup.py
+
+[report]
+exclude_lines =
+    pragma: no cover
+    if __name__ == .__main__.:
+    raise SystemExit
+show_missing = True
