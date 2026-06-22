@@ -1,0 +1,28 @@
+{
+  "$comment": "Homework 5 — MCP server configuration (four servers). Secrets are referenced via ${ENV_VARS}; never commit real tokens. See HOWTORUN.md for setup.",
+  "mcpServers": {
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_PERSONAL_ACCESS_TOKEN}"
+      }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "C:\\code\\HW\\gen-ai-software-engineering\\homework-5"
+      ]
+    },
+    "atlassian": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.atlassian.com/v1/sse"]
+    },
+    "custom-lorem-mcp": {
+      "command": "python",
+      "args": ["custom-mcp-server/server.py"]
+    }
+  }
+}

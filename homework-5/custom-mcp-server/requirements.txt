@@ -1,0 +1,5 @@
+# Runtime dependency for the custom MCP server (Homework 5, Task 4).
+fastmcp>=3.0,<4.0
+
+# Test-only dependencies (used by tests/test_server.py).
+pytest>=8.0
