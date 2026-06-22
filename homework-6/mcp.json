@@ -1,0 +1,13 @@
+{
+  "$comment": "Homework 6 — two MCP servers. context7 (used by Agent 2 during code generation) and the custom pipeline-status FastMCP server. Run paths are relative to the homework-6 folder.",
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@latest"]
+    },
+    "pipeline-status": {
+      "command": "python",
+      "args": ["mcp/server.py"]
+    }
+  }
+}
